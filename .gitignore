@@ -1,0 +1,13 @@
+# API keys / env
+.env
+*.env
+
+# Auto-generated session files
+escalation_log_*.json
+summary_*.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store

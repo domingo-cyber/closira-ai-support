@@ -1,0 +1,79 @@
+{
+  "business": {
+    "name": "Bloom Aesthetics Clinic",
+    "tagline": "Expert aesthetic treatments in a welcoming environment"
+  },
+  "hours": {
+    "open": "Monday to Saturday",
+    "times": "9:00 AM to 7:00 PM",
+    "closed": "Sunday"
+  },
+  "services": [
+    {
+      "name": "Botox",
+      "description": "Anti-wrinkle injections to smooth fine lines and wrinkles",
+      "price_from": 200,
+      "currency": "GBP",
+      "notes": "Results typically last 3-4 months"
+    },
+    {
+      "name": "Dermal Fillers",
+      "description": "Hyaluronic acid fillers for lips, cheeks, jawline, and more",
+      "price_from": 250,
+      "currency": "GBP",
+      "notes": "Results typically last 6-18 months depending on area"
+    },
+    {
+      "name": "Consultation",
+      "description": "Initial consultation with a qualified aesthetician to discuss treatment options",
+      "price_from": 0,
+      "currency": "GBP",
+      "notes": "Free of charge, no obligation"
+    }
+  ],
+  "booking": {
+    "methods": ["WhatsApp", "Website"],
+    "cancellation_policy": "24-hour notice required for cancellations",
+    "deposit": "Not mentioned in SOP"
+  },
+  "escalation_triggers": [
+    "complaint",
+    "medical question",
+    "pricing negotiation",
+    "more than 2 unanswered questions"
+  ],
+  "contact": {
+    "whatsapp": "Available via WhatsApp",
+    "website": "Available via website"
+  },
+  "faq": [
+    {
+      "question": "What are your opening hours?",
+      "answer": "We are open Monday to Saturday, 9:00 AM to 7:00 PM. We are closed on Sundays."
+    },
+    {
+      "question": "How much does Botox cost?",
+      "answer": "Botox treatments start from £200. For a precise quote tailored to your needs, we recommend booking a free consultation."
+    },
+    {
+      "question": "How much do fillers cost?",
+      "answer": "Dermal fillers start from £250. For a precise quote tailored to your needs, we recommend booking a free consultation."
+    },
+    {
+      "question": "Is the consultation free?",
+      "answer": "Yes, consultations at Bloom Aesthetics Clinic are completely free of charge with no obligation."
+    },
+    {
+      "question": "How do I book an appointment?",
+      "answer": "You can book an appointment via WhatsApp or through our website."
+    },
+    {
+      "question": "What is the cancellation policy?",
+      "answer": "We require at least 24 hours' notice for any cancellations."
+    },
+    {
+      "question": "What services do you offer?",
+      "answer": "We offer Botox (from £200), Dermal Fillers (from £250), and free consultations."
+    }
+  ]
+}
